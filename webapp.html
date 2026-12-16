@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Startup CEO | Nathan Beckstead</title>
+<style>
+:root{--bg:#0b1220;--panel:#132033;--panel2:#18283e;--line:#293b52;--ink:#f4f7fb;--muted:#a8bad0;--mint:#55e0b2;--gold:#f4c977;--blue:#7fb6ff;--red:#ff9a9a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#192d43 0,transparent 43%),var(--bg);color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}button,input,select{font:inherit}button,a,input,select{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--mint)}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.52}a{color:inherit;text-decoration:none}h1,h2,h3,p{margin:0}h2{font-size:21px}h3{font-size:16px}small{color:var(--muted)}.muted{color:var(--muted)}.positive{color:var(--mint)!important}.negative{color:var(--red)!important}.nav{border-bottom:1px solid var(--line);background:#0c1424d9}.nav-inner{max-width:1320px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;font-weight:800}.brand-mark{display:grid;place-items:center;width:32px;height:32px;background:var(--mint);color:#10342c;border-radius:8px;font-size:20px}.links{display:flex;flex-wrap:wrap;gap:20px;font-size:13px;color:var(--muted)}.links a:hover{color:white}.container{max-width:1320px;margin:auto;padding:28px 24px 35px}.heading{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:22px}.eyebrow{color:var(--mint);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800;margin-bottom:6px}h1{font-size:clamp(34px,5vw,53px);letter-spacing:-2px;line-height:1.1}.heading p{color:var(--muted);margin-top:7px}.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);padding:7px 11px;border-radius:30px;color:var(--muted);font-size:12px}.dot{height:7px;width:7px;border-radius:100%;background:var(--mint);box-shadow:0 0 10px var(--mint)}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}.card-padding{padding:19px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.section-head p{font-size:12px;color:var(--muted)}
+.top-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(290px,1fr);gap:16px}.scene-card{position:relative}.scene-head{position:absolute;top:15px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:start;gap:10px;z-index:2;pointer-events:none}.scene-title{background:#102239dd;border:1px solid #43617a;border-radius:10px;padding:8px 12px;max-width:65%;overflow:hidden}.scene-title strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}.scene-title small{font-size:11px}.scene-level{background:#102239dd;border:1px solid #43617a;color:#e2f0fd;border-radius:20px;padding:7px 11px;font-size:11px;font-weight:bold;white-space:nowrap}.scene-canvas{width:100%;height:auto;aspect-ratio:2/1;display:block;background:#193752}.scene-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 15px;color:var(--muted);font-size:12px}.scene-footer b{color:var(--ink)}.setup h2{margin-bottom:4px}.setup>p{margin-bottom:16px;font-size:13px;color:var(--muted)}.field{margin-bottom:12px}.field label{display:block;color:#d7e2ef;font-size:12px;font-weight:bold;margin-bottom:5px}input,select{width:100%;min-height:40px;border:1px solid #3a4b61;border-radius:8px;background:#0d1829;padding:9px 10px;color:var(--ink)}select option{background:#132033}.model-info{border:1px solid #31465b;border-radius:9px;background:#0d1929;padding:10px 12px;font-size:12px;color:#b8c8d9;margin:10px 0 14px;min-height:63px}.primary{background:var(--mint);border:0;color:#08382a;font-weight:800;border-radius:8px;padding:11px 16px;width:100%;transition:filter .2s,transform .2s}.primary:hover{filter:brightness(1.1);transform:translateY(-1px)}.secondary{background:transparent;border:1px solid #42546b;color:var(--ink);border-radius:8px;padding:8px 12px;font-size:12px}.secondary:hover{background:#26374d}.mission{display:none}.mission.show{display:flex;flex-direction:column;gap:13px}.mission h2{font-size:23px}.progress-top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}.progress-track{height:10px;border-radius:20px;background:#081322;overflow:hidden;margin-top:7px}.progress-bar{height:100%;width:0;background:linear-gradient(90deg,#38b99b,#75efbf);border-radius:20px;transition:width .5s}.mission-info{border-top:1px solid var(--line);padding-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.mission-info span{display:block;font-size:11px;color:var(--muted)}.mission-info strong{display:block;font-size:16px}.tip{background:#20344a;padding:11px;border-radius:8px;color:#d6e5f6;font-size:12px}.mission .secondary{margin-top:auto;align-self:start}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.metric{padding:15px;position:relative;overflow:hidden}.metric-label{color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:5px}.metric-label i{font-style:normal;font-size:18px;line-height:1}.metric-value{font-size:clamp(22px,3vw,31px);letter-spacing:-1px;font-weight:800;margin:4px 0;white-space:nowrap;font-variant-numeric:tabular-nums}.metric small{font-size:11px}.metric.pulse{animation:pop .45s ease}@keyframes pop{50%{box-shadow:0 0 0 2px #55e0b2b0;transform:translateY(-2px)}}
+.main-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.action{padding:12px;text-align:left;min-height:112px;border-radius:10px;border:1px solid #334963;background:#172a41;color:var(--ink);transition:background .2s,transform .2s;display:flex;flex-direction:column;gap:6px}.action:not(:disabled):hover{background:#233d57;border-color:var(--mint);transform:translateY(-2px)}.action-top{display:flex;align-items:center;gap:8px}.action-icon{width:33px;height:33px;display:grid;place-items:center;flex:none;border-radius:8px;background:#27435a;font-size:18px}.action-name{font-size:14px;font-weight:bold;line-height:1.2}.action-cost{color:var(--gold);font-size:12px;font-weight:bold}.action-desc{font-size:12px;color:#b3c4d8;line-height:1.35}.action-cost.free{color:var(--mint)}.last-event{margin-top:12px;border:1px solid #364d62;border-radius:10px;background:#102033;padding:12px;font-size:13px;min-height:62px}.last-event strong{color:var(--gold);display:block;font-size:12px;margin-bottom:3px}.finance-top{display:flex;gap:10px;flex-wrap:wrap}.finance-top div{flex:1;min-width:96px;background:#101b2d;border-radius:8px;padding:9px 11px}.finance-top small{display:block;font-size:11px}.finance-top strong{display:block;font-size:16px;font-variant-numeric:tabular-nums}.chart{width:100%;height:207px;display:block;margin-top:6px}.chart-key{font-size:11px;color:var(--muted);display:flex;gap:10px;justify-content:center}.key-line{display:inline-block;width:14px;height:3px;border-radius:4px;background:var(--mint);vertical-align:middle;margin-right:4px}.history{margin-top:16px}.table-scroll{overflow:auto;max-height:320px}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:13px}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px;background:#132033;position:sticky;top:0}td,th{padding:11px 12px;border-bottom:1px solid var(--line)}td:nth-child(n+3),th:nth-child(n+3){text-align:right}td:last-child{font-weight:bold}.history-empty{padding:15px;color:var(--muted);font-size:13px}.result{display:none;margin-bottom:16px;border:1px solid #55e0b2;background:linear-gradient(110deg,#153d37,#14263c);padding:20px;border-radius:14px}.result.show{display:block}.result h2{font-size:29px;color:var(--mint);margin:3px 0}.result p{color:#d3e6e6;margin-top:8px}.result-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.result-row>div{background:#0e1d2d80;border-radius:8px;padding:11px 14px;flex:1;min-width:125px}.result-row small{display:block}.result-row strong{display:block;font-size:22px}.result .primary{width:auto;margin-top:15px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#8296ae;font-size:12px;margin-top:22px}.foot a{color:var(--mint)}
+@media(max-width:920px){.top-grid{grid-template-columns:1fr}.main-grid{grid-template-columns:1fr}.scene-canvas{aspect-ratio:2.1/1}.setup{display:grid;grid-template-columns:1fr 1fr;gap:10px}.setup h2,.setup>p,.setup .model-info,.setup .primary{grid-column:1/-1}.setup>p,.field{margin:0}.setup .model-info{margin:0}.mission.show{display:flex}.metrics{grid-template-columns:repeat(2,1fr)}}@media(max-width:490px){.container{padding:22px 12px}.nav-inner{padding:12px}.links{gap:13px}.scene-head{top:9px;left:9px;right:9px}.scene-title{padding:5px 8px}.scene-title strong{font-size:12px}.scene-level{padding:5px 8px}.scene-footer{font-size:10px;padding:8px}.metric{padding:12px}.card-padding{padding:13px}.actions{gap:7px}.action{padding:9px}.action-name{font-size:12px}.action-icon{width:27px;height:27px;font-size:16px}.setup{grid-template-columns:1fr}.chart{height:180px}.heading{margin-bottom:15px}.heading h1{font-size:38px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark">◆</span>Nathan Beckstead</a><div class="links"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a href="scratch.html">Peru & Tableau</a><a href="webapp.html" aria-current="page">Web App</a></div></div></nav>
+<main class="container">
+<div class="heading"><div><div class="eyebrow">IS 201 · Interactive business game</div><h1>Startup CEO<span style="color:var(--mint)">.</span></h1><p>Build a company from the ground up in 12 months. Every decision counts.</p></div><span class="pill"><span class="dot"></span> Single-player strategy game</span></div>
+<section class="result" id="result" aria-live="polite"><div class="eyebrow">Year-end report</div><h2 id="resultTitle"></h2><p id="resultText"></p><div class="result-row" id="resultStats"></div><button class="primary" id="playAgain">Start a new company</button></section>
+<div class="top-grid">
+<section class="card scene-card" aria-label="Animated company headquarters">
+<div class="scene-head"><div class="scene-title"><strong id="sceneName">Your future company</strong><small id="sceneIndustry">Office preview</small></div><div class="scene-level" id="sceneLevel">Level 1 · Startup</div></div>
+<canvas class="scene-canvas" id="scene" width="880" height="440" role="img" aria-label="Illustrated city with company offices and animated employees"></canvas>
+<div class="scene-footer"><span>🏢 <b id="officeLabel">Startup office</b></span><span>👥 <b id="sceneTeam">1</b> on team</span><span>⭐ Quality <b id="sceneQuality">1 / 5</b></span></div>
+</section>
+<section class="card card-padding" id="setupPanel">
+<form class="setup" id="setup"><h2>Launch your company</h2><p>Choose your business and take the CEO's chair.</p>
+<div class="field"><label for="company">Company name</label><input id="company" maxlength="32" placeholder="e.g. Summit Ventures" value="Summit Ventures" required></div>
+<div class="field"><label for="industry">Business type</label><select id="industry"><option value="tech">💻 Tech startup</option><option value="outdoor">🏔 Outdoor gear company</option><option value="agency">📣 Marketing agency</option></select></div>
+<div class="field"><label for="difficulty">Difficulty</label><select id="difficulty"><option value="easy">Easy — $15,000 capital</option><option value="normal" selected>Normal — $10,000 capital</option><option value="hard">Hard — $7,500 capital</option></select></div>
+<div id="modelInfo" class="model-info"></div><button class="primary" type="submit">Launch business →</button></form>
+<div class="mission" id="mission"><div><div class="eyebrow">Your mission</div><h2 id="missionName">Company</h2><p class="muted" id="missionSub"></p></div><div><div class="progress-top"><b id="monthLabel">Month 1 of 12</b><span id="progressLabel">0/12 completed</span></div><div class="progress-track"><div class="progress-bar" id="progressBar"></div></div></div><div class="mission-info"><div><span>Customer capacity</span><strong id="capacity">—</strong></div><div><span>Team spaces</span><strong id="teamSpaces">—</strong></div><div><span>Revenue per customer</span><strong id="unitRate">—</strong></div><div><span>Monthly overhead</span><strong id="overhead">—</strong></div></div><div class="tip" id="tip">Take one action per month. Your decisions persist and affect future results.</div><button class="secondary" id="reset" type="button">↻ Restart game</button></div>
+</section></div>
+<section class="metrics" aria-label="Company performance">
+<div class="card metric"><div class="metric-label">Cash balance <i>💵</i></div><div class="metric-value" id="cash">$10,000</div><small>Available capital</small></div>
+<div class="card metric"><div class="metric-label">Customers <i>👥</i></div><div class="metric-value" id="customers">20</div><small>Active customer demand</small></div>
+<div class="card metric"><div class="metric-label">Monthly profit <i>📈</i></div><div class="metric-value" id="profit">$0</div><small>After expenses & decision costs</small></div>
+<div class="card metric"><div class="metric-label">Employees <i>🧑‍💼</i></div><div class="metric-value" id="team">1</div><small>Includes you, the founder</small></div>
+</section>
+<div class="main-grid"><section class="card card-padding"><div class="section-head"><div><h2>Make a decision</h2><p>One decision advances the simulation one month.</p></div><span class="pill" id="actionStatus">Not started</span></div><div class="actions" id="actions"></div><div class="last-event" role="status" aria-live="polite"><strong id="eventTitle">Ready to start?</strong><span id="eventText">Launch your business to make your first decision.</span></div></section>
+<section class="card card-padding"><div class="section-head"><div><h2>Financial performance</h2><p>Your company's cash over time</p></div><span class="pill" style="color:var(--mint)">● Live</span></div><div class="finance-top"><div><small>Revenue</small><strong id="revenue">$0</strong></div><div><small>Total expenses</small><strong id="expenses">$0</strong></div><div><small>Year-to-date profit</small><strong id="totalProfit">$0</strong></div></div><canvas class="chart" id="chart" role="img" aria-label="Line chart of company cash balance by month"></canvas><div class="chart-key"><span><i class="key-line"></i>Cash balance</span><span>· Last completed month: <b id="lastMonth">0</b></span></div></section></div>
+<section class="card card-padding history"><div class="section-head"><div><h2>Decision history</h2><p>Review the results of your strategy.</p></div></div><div class="table-scroll"><table><thead><tr><th>Month</th><th>Decision</th><th>Revenue</th><th>Expenses</th><th>Cash</th><th>Net profit</th></tr></thead><tbody id="history"></tbody></table><div class="history-empty" id="emptyHistory">No decisions yet. Your monthly results will appear here.</div></div></section>
+<footer class="foot"><span>Designed by Nathan Beckstead with AI assistance · IS 201</span><span>Fictional simulation, not financial advice. <a href="scratch.html">Back to Peru page →</a></span></footer>
+</main>
+<script>
+"use strict";
+// All gameplay, styling, illustrations, and animations live in this single HTML file.
+const $=id=>document.getElementById(id);
+const money=n=>(n<0?"−":"")+"$"+Math.abs(Math.round(n)).toLocaleString("en-US");
+const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+const MODELS={
+tech:{name:"Tech startup",rate:85,margin:.82,demand:18,growth:5,capacity:54,overhead:850,market:24,desc:"High margins and scalable software, but larger fixed operating costs."},
+outdoor:{name:"Outdoor gear",rate:105,margin:.48,demand:26,growth:7,capacity:65,overhead:550,market:34,desc:"Premium products and strong demand, with higher inventory costs."},
+agency:{name:"Marketing agency",rate:135,margin:.72,demand:15,growth:4,capacity:33,overhead:650,market:18,desc:"High-value clients, but a smaller customer capacity per employee."}
+};
+const LEVELS={easy:{name:"Easy",capital:15000,cost:.9,growth:1.15,risk:.10},normal:{name:"Normal",capital:10000,cost:1,growth:1,risk:.18},hard:{name:"Hard",capital:7500,cost:1.15,growth:.85,risk:.28}};
+const OFFICES=[{name:"Startup office",slots:3,bonus:0,overhead:0},{name:"Growing headquarters",slots:6,bonus:25,overhead:450},{name:"Corporate campus",slots:10,bonus:55,overhead:1000}];
+const ACTIONS=[
+{id:"marketing",icon:"📣",name:"Marketing campaign",desc:"Attract a wave of new customers this month.",cost:950},
+{id:"hire",icon:"🧑‍💼",name:"Hire employee",desc:"Add one employee and serving capacity; +$650 base monthly payroll.",cost:750},
+{id:"product",icon:"🛠️",name:"Improve product",desc:"Raise quality, customer loyalty and future revenue per customer.",cost:1300},
+{id:"expand",icon:"🏗️",name:"Expand office",desc:"Build a bigger headquarters with more team space and capacity.",cost:3100},
+{id:"save",icon:"💰",name:"Save & optimize",desc:"Spend nothing and reduce this month's fixed costs by 15%.",cost:0},
+{id:"network",icon:"🤝",name:"Find partnerships",desc:"Bring in new customers and permanently grow organic demand.",cost:600}
+];
+function initial(industry="tech",difficulty="normal",name="Your future company"){
+ const m=MODELS[industry],d=LEVELS[difficulty];
+ return {name,industry,difficulty,capital:d.capital,cash:d.capital,customers:m.demand,team:1,quality:1,office:0,network:0,month:0,profit:0,revenue:0,expenses:0,history:[],balances:[d.capital],started:false,done:false};
+}
+let state=initial(), busy=false, turnTimer=null;
+const m=()=>MODELS[state.industry], d=()=>LEVELS[state.difficulty];
+const actionCost=a=>Math.round(a.cost*(a.id==="expand"?(state.office+1):1)*d().cost);
+const capacity=()=>state.team*m().capacity+OFFICES[state.office].bonus;
+const rate=()=>Math.round(m().rate*(1+(state.quality-1)*.14));
+const fixedCost=()=>Math.round((m().overhead+(state.team-1)*650+OFFICES[state.office].overhead)*d().cost);
+function unavailable(a){
+ if(!state.started)return "Launch business first";
+ if(state.done)return "Game complete";
+ if(busy)return "Processing";
+ if(a.id==="hire"&&state.team>=OFFICES[state.office].slots)return "Expand office first";
+ if(a.id==="product"&&state.quality>=5)return "Maximum quality reached";
+ if(a.id==="expand"&&state.office>=OFFICES.length-1)return "Maximum office level";
+ if(state.cash<actionCost(a))return "Not enough cash";
+ return "";
+}
+function createActionButtons(){
+ const holder=$("actions");holder.innerHTML="";
+ ACTIONS.forEach(a=>{
+  const reason=unavailable(a),cost=actionCost(a),button=document.createElement("button");
+  button.type="button";button.className="action";button.disabled=!!reason;button.title=reason||a.desc;
+  const displayedCost=reason&&reason!=="Launch business first"&&reason!=="Game complete"&&reason!=="Processing"?reason:cost?money(cost)+" investment":"Free";
+  button.innerHTML='<span class="action-top"><span class="action-icon">'+a.icon+'</span><span class="action-name">'+a.name+'</span></span><span class="action-cost '+(!cost?"free":"")+'">'+displayedCost+'</span><span class="action-desc">'+a.desc+'</span>';
+  button.addEventListener("click",()=>takeTurn(a));holder.appendChild(button);
+ });
+}
+function render(){
+ $("sceneName").textContent=state.name;
+ $("sceneIndustry").textContent=state.started?m().name+" · "+d().name:"Office preview";
+ $("sceneLevel").textContent="Level "+(state.office+1)+" · "+["Startup","Growing","Enterprise"][state.office];
+ $("officeLabel").textContent=OFFICES[state.office].name;
+ $("sceneTeam").textContent=state.team;$("sceneQuality").textContent=state.quality+" / 5";
+ $("cash").textContent=money(state.cash);$("cash").className="metric-value "+(state.cash<0?"negative":"positive");
+ $("customers").textContent=state.customers;$("profit").textContent=money(state.profit);$("profit").className="metric-value "+(state.profit>0?"positive":state.profit<0?"negative":"");
+ $("team").textContent=state.team;$("revenue").textContent=money(state.revenue);$("expenses").textContent=money(state.expenses);
+ $("totalProfit").textContent=money(state.cash-state.capital);$("totalProfit").className=state.cash<state.capital?"negative":"positive";
+ $("lastMonth").textContent=state.month;
+ $("missionName").textContent=state.name;$("missionSub").textContent=m().name+" · "+d().name+" difficulty";
+ $("monthLabel").textContent=state.done?"Simulation complete":"Month "+(state.month+1)+" of 12";
+ $("progressLabel").textContent=state.month+"/12 completed";$("progressBar").style.width=state.month/12*100+"%";
+ $("capacity").textContent=capacity()+" / mo.";$("teamSpaces").textContent=state.team+" / "+OFFICES[state.office].slots;
+ $("unitRate").textContent=money(rate());$("overhead").textContent=money(fixedCost());
+ $("actionStatus").textContent=!state.started?"Not started":state.done?"Complete":"Month "+(state.month+1);
+ $("tip").textContent=state.customers>capacity()?"Demand exceeds capacity. Hiring or expanding can help you serve more customers.":state.cash<2000?"Cash is tight. Watch payroll and consider saving to build a cushion.":"Serve customers, manage expenses, and build a profitable business.";
+ $("emptyHistory").hidden=state.history.length>0;
+ $("history").innerHTML=state.history.slice().reverse().map(h=>'<tr><td>'+h.month+'</td><td>'+h.action+'</td><td>'+money(h.revenue)+'</td><td>'+money(h.expenses)+'</td><td>'+money(h.cash)+'</td><td class="'+(h.profit<0?'negative':'positive')+'">'+money(h.profit)+'</td></tr>').join("");
+ createActionButtons();drawChart();
+}
+function updatePreview(){
+ if(state.started)return;
+ state=initial($("industry").value,$("difficulty").value);
+ $("modelInfo").textContent=m().desc+" Base revenue: "+money(m().rate)+" per served customer; contribution margin: "+Math.round(m().margin*100)+"%.";
+ render();
+}
+$("industry").addEventListener("change",updatePreview);$("difficulty").addEventListener("change",updatePreview);
+$("setup").addEventListener("submit",e=>{
+ e.preventDefault();const name=$("company").value.trim();if(!name){$("company").focus();return;}
+ state=initial($("industry").value,$("difficulty").value,name);state.started=true;
+ $("setup").style.display="none";$("mission").classList.add("show");
+ $("eventTitle").textContent="Company launched!";$("eventText").textContent=state.name+" opened its doors with "+money(state.cash)+". Choose your first decision.";
+ render();spawnEffect(["🚀","OPEN"],true);
+});
+function randomEvent(){
+ const roll=Math.random();
+ if(roll<d().risk){const v=Math.round((350+Math.random()*650)*d().cost);return {title:"Unexpected expense",text:"Equipment repairs cost "+money(v)+".",expense:v,extra:0};}
+ if(roll<d().risk+.16){const n=8+Math.floor(Math.random()*12);return {title:"Great publicity!",text:"A positive review brought "+n+" new customers.",expense:0,extra:n};}
+ if(roll<d().risk+.25){return {title:"New competitor",text:"You lost 7 customers to a competitor.",expense:0,extra:-7};}
+ return {title:"Steady month",text:"Business operations continued as planned.",expense:0,extra:0};
+}
+function takeTurn(a){
+ if(unavailable(a))return;
+ busy=true;
+ const cost=actionCost(a);
+ let gained=0, effects=[];
+ if(a.id==="marketing"){gained+=m().market;effects=["📣","+"+m().market+" leads"];}
+ if(a.id==="hire"){state.team++;gained+=4;effects=["🧑‍💼","+1 employee"];}
+ if(a.id==="product"){state.quality++;effects=["⭐","Quality "+state.quality];}
+ if(a.id==="expand"){state.office++;effects=["🏗️","Office level "+(state.office+1)];}
+ if(a.id==="network"){state.network++;gained+=10;effects=["🤝","+10 leads"];}
+ if(a.id==="save"){effects=["💰","Lower overhead"];}
+ const event=randomEvent();
+ const organic=Math.round((m().growth+(state.quality-1)*2+state.network*2)*d().growth);
+ const churn=Math.round(state.customers*Math.max(.02,.09-(state.quality-1)*.015));
+ state.customers=Math.max(0,state.customers+organic+gained+event.extra-churn);
+ const served=Math.min(state.customers,capacity());
+ const revenue=served*rate(),variable=Math.round(revenue*(1-m().margin));
+ const operating=Math.round(fixedCost()*(a.id==="save"?.85:1));
+ const expenses=cost+operating+variable+event.expense;
+ const profit=revenue-expenses;
+ state.month++;state.revenue=revenue;state.expenses=expenses;state.profit=profit;state.cash+=profit;
+ state.balances.push(state.cash);
+ state.history.push({month:state.month,action:a.name,revenue,expenses,cash:state.cash,profit});
+ state.done=state.month>=12||state.cash<0;
+ $("eventTitle").textContent="Month "+state.month+" · "+event.title;
+ $("eventText").textContent=event.text+" Served "+served+" of "+state.customers+" customers. Net result: "+money(profit)+".";
+ render();spawnEffect(effects.concat([(profit>=0?"+":"")+money(profit)]),profit>=0);
+ for(const node of document.querySelectorAll(".metric")){node.classList.remove("pulse");void node.offsetWidth;node.classList.add("pulse");}
+ turnTimer=window.setTimeout(()=>{busy=false;turnTimer=null;render();if(state.done)finish();},500);
+}
+function finish(){
+ const gain=state.cash-state.capital,bankrupt=state.cash<0;
+ const rating=bankrupt?"Bankrupt":state.cash>=state.capital*3?"Visionary CEO":state.cash>=state.capital*2?"Outstanding CEO":gain>0?"Profitable founder":gain===0?"Break-even entrepreneur":"Learning entrepreneur";
+ $("resultTitle").textContent=rating;
+ $("resultText").textContent=bankrupt?"Your company ran out of cash. Try limiting fixed costs and expanding only when demand supports it.":"You completed all 12 months. "+(gain>0?"Your company grew its starting capital by "+Math.round(gain/state.capital*100)+"%.":"Your company did not generate a net gain. Try a different mix of customer growth and cost control.");
+ const totalRevenue=state.history.reduce((sum,h)=>sum+h.revenue,0);
+ $("resultStats").innerHTML=[["Final cash",money(state.cash)],["Total net profit",money(gain)],["Year revenue",money(totalRevenue)],["Final team",state.team+" people"]].map(([label,value])=>'<div><small>'+label+'</small><strong>'+value+'</strong></div>').join("");
+ $("result").classList.add("show");$("result").scrollIntoView({behavior:reduced?"auto":"smooth",block:"nearest"});
+}
+function restart(){
+ if(state.started&&!state.done&&!confirm("Restart your business? Your current progress will be lost."))return;
+ if(turnTimer!==null){window.clearTimeout(turnTimer);turnTimer=null;}
+ busy=false;state=initial($("industry").value,$("difficulty").value);
+ $("setup").style.display="";$("mission").classList.remove("show");$("result").classList.remove("show");
+ $("eventTitle").textContent="Ready to start?";$("eventText").textContent="Launch your business to make your first decision.";
+ particles=[];updatePreview();window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});
+}
+$("reset").addEventListener("click",restart);$("playAgain").addEventListener("click",restart);
+
+// A responsive, dependency-free cash chart.
+function drawChart(){
+ const canvas=$("chart"),rect=canvas.getBoundingClientRect(),w=Math.max(220,rect.width),h=Math.max(150,rect.height),pixel=window.devicePixelRatio||1;
+ canvas.width=w*pixel;canvas.height=h*pixel;
+ const g=canvas.getContext("2d");g.scale(pixel,pixel);
+ const left=65,right=14,top=13,bottom=25,plotW=w-left-right,plotH=h-top-bottom;
+ const values=state.balances;
+ const rawMax=Math.max(1000,...values),rawMin=Math.min(0,...values);
+ const step=Math.pow(10,Math.floor(Math.log10((rawMax-rawMin)/4)));
+ const tickStep=Math.ceil((rawMax-rawMin)/4/step)*step;
+ const max=Math.ceil(rawMax/tickStep)*tickStep,min=Math.floor(rawMin/tickStep)*tickStep;
+ const x=i=>left+i/12*plotW,y=v=>top+(max-v)/(max-min)*plotH;
+ g.font="10px Arial";g.textAlign="right";g.textBaseline="middle";
+ for(let v=min;v<=max;v+=tickStep){g.strokeStyle="#32445a";g.beginPath();g.moveTo(left,y(v));g.lineTo(w-right,y(v));g.stroke();g.fillStyle="#a8bad0";g.fillText(money(v),left-7,y(v));}
+ g.textAlign="center";g.textBaseline="top";[0,3,6,9,12].forEach(i=>{g.fillStyle="#a8bad0";g.fillText(i===0?"Start":"M"+i,x(i),h-bottom+8);});
+ if(values.length>1){const grad=g.createLinearGradient(0,top,0,h-bottom);grad.addColorStop(0,"#55e0b245");grad.addColorStop(1,"#55e0b200");g.fillStyle=grad;g.beginPath();g.moveTo(x(0),y(0));values.forEach((v,i)=>g.lineTo(x(i),y(v)));g.lineTo(x(values.length-1),y(0));g.closePath();g.fill();}
+ g.strokeStyle="#55e0b2";g.lineWidth=2.7;g.lineJoin="round";g.beginPath();values.forEach((v,i)=>i===0?g.moveTo(x(i),y(v)):g.lineTo(x(i),y(v)));g.stroke();
+ values.forEach((v,i)=>{g.fillStyle="#55e0b2";g.beginPath();g.arc(x(i),y(v),i===values.length-1?4.5:2.4,0,Math.PI*2);g.fill();});
+ canvas.setAttribute("aria-label","Cash balance: "+values.map((v,i)=>"month "+i+" "+money(v)).join(", "));
+}
+window.addEventListener("resize",drawChart);
+
+// Animated miniature city. Original illustrations are drawn with Canvas, so
+// no external image assets, fonts, libraries, or internet connection are required.
+const scene=$("scene"),g=scene.getContext("2d");
+const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let particles=[],last=performance.now(),clock=0,officeVisual=0;
+function rect(x,y,w,h,color){g.fillStyle=color;g.fillRect(x,y,w,h)}
+function poly(points,color){g.fillStyle=color;g.beginPath();points.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath();g.fill()}
+function ellipse(x,y,rx,ry,color){g.fillStyle=color;g.beginPath();g.ellipse(x,y,rx,ry,0,0,Math.PI*2);g.fill()}
+function round(x,y,w,h,r,color){g.fillStyle=color;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
+function building(x,base,w,h,front,side,roof,windowColor,cols,rows,isMain=false){
+ const depth=28,top=base-h;
+ ellipse(x+w*.6,base+9,w*.68,14,"#182c3975");
+ poly([[x+w,top],[x+w+depth,top-15],[x+w+depth,base-15],[x+w,base]],side);
+ poly([[x,top],[x+depth,top-15],[x+w+depth,top-15],[x+w,top]],roof);
+ rect(x,top,w,h,front);
+ rect(x,top,w,5,isMain?"#8cd7e4":"#9cbed0");
+ const gap=11,ww=(w-gap*(cols+1))/cols, usable=h-40,wh=Math.min(23,(usable-(rows+1)*8)/rows);
+ if(wh>0)for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+   const y=top+14+r*(wh+8),xx=x+gap+c*(ww+gap);
+   const lit=(r+c)%3!==1;
+   rect(xx,y,ww,wh,lit?windowColor:"#2b5870");
+   rect(xx+2,y+2,ww-4,2,"#ffffff34");
+ }
+ if(isMain){
+  rect(x+w/2-21,base-38,42,38,"#163b4d");rect(x+w/2-19,base-36,17,34,"#6db8c8");rect(x+w/2+2,base-36,17,34,"#8bc9d6");
+  rect(x+5,base-4,w-10,4,"#114457");
+ }else{rect(x+w/2-9,base-22,18,22,"#33536a")}
+}
+function tree(x,y,s=1){
+ ellipse(x+8*s,y,15*s,5*s,"#173e3c77");rect(x-3*s,y-31*s,6*s,31*s,"#774d39");
+ ellipse(x,y-34*s,19*s,23*s,"#2c856e");ellipse(x-13*s,y-25*s,15*s,15*s,"#368e75");ellipse(x+13*s,y-27*s,14*s,18*s,"#429e7f");
+}
+function person(x,y,i,time){
+ const walk=reduced?0:Math.sin(time*9+i*1.8)*4, bob=reduced?0:Math.abs(Math.sin(time*9+i*1.8))*1.8;
+ const colors=["#f5c56c","#66d6b2","#a4b9fd","#f0a6a0","#78b8e5","#9ad08f"];
+ const skin=["#efbc8e","#c78760","#986247","#f0c7aa"][i%4];
+ ellipse(x,y+2,10,3,"#0d243c66");
+ g.lineWidth=3.5;g.lineCap="round";g.strokeStyle="#18273c";g.beginPath();g.moveTo(x-2,y-9-bob);g.lineTo(x-4+walk,y);g.moveTo(x+2,y-9-bob);g.lineTo(x+4-walk,y);g.stroke();
+ round(x-8,y-23-bob,16,15,4,colors[i%colors.length]);
+ g.lineWidth=3;g.strokeStyle=skin;g.beginPath();g.moveTo(x-7,y-20-bob);g.lineTo(x-10-walk/2,y-11-bob);g.moveTo(x+7,y-20-bob);g.lineTo(x+10+walk/2,y-11-bob);g.stroke();
+ ellipse(x,y-29-bob,7,8,skin);ellipse(x-1,y-32-bob,7,4,"#2c2735");rect(x+2,y-29-bob,2,2,"#2b2a37");
+}
+function spawnEffect(labels,positive){
+ if(reduced)return;
+ labels.forEach((label,i)=>particles.push({x:390+i*68,y:190+i*7,age:0,life:1.65,label,color:positive?"#75f0b8":"#ffb29d",vx:(i-1)*20}));
+ for(let i=0;i<16;i++)particles.push({x:440+Math.random()*70-35,y:249,age:0,life:.7+Math.random()*.8,label:i%3===0?"$":"",color:positive?"#f4ce75":"#ffad97",vx:Math.random()*150-75,vy:-(60+Math.random()*100)});
+}
+function animate(now){
+ const dt=Math.min(.05,(now-last)/1000);last=now;clock+=reduced?0:dt;
+ const W=880,H=440;
+ const sky=g.createLinearGradient(0,0,0,340);sky.addColorStop(0,"#15314e");sky.addColorStop(1,"#88b5c0");
+ rect(0,0,W,H,sky);
+ ellipse(714,86,42,42,"#f9dc93");
+ // Distant city buildings and rolling hills.
+ poly([[0,241],[110,156],[181,199],[278,123],[378,215],[486,153],[568,207],[666,133],[782,190],[880,143],[880,320],[0,320]],"#5b8499");
+ poly([[0,263],[95,202],[159,248],[264,195],[345,258],[448,205],[553,254],[662,196],[773,251],[880,203],[880,320],[0,320]],"#476d84");
+ for(let i=0;i<13;i++){let x=i*75-12,h=35+(i*29)%62;rect(x,267-h,46,h,"#496e84");for(let j=0;j<Math.floor(h/15);j++)for(let k=0;k<3;k++)rect(x+7+k*12,274-h+j*15,5,6,(j+k+i)%3===0?"#c6c79e":"#63899b");}
+ rect(0,267,W,173,"#3f786c");rect(0,305,W,135,"#3b7469");
+ poly([[0,318],[880,318],[880,378],[0,378]],"#385260");
+ rect(0,315,W,6,"#a3b0a6");rect(0,378,W,7,"#a3b0a6");
+ for(let i=0;i<11;i++)rect(i*90+12,347,47,3,"#b5cbca80");
+ // Park, landscaping and surrounding workplaces.
+ poly([[25,293],[230,293],[260,314],[50,314]],"#679b83");poly([[650,293],[835,293],[864,314],[674,314]],"#679b83");
+ building(38,301,106,102,"#668c9d","#40677c","#a3b9c2","#bad8cb",3,3);
+ building(164,301,74,79,"#789596","#526f77","#acc3bd","#c8e5d6",2,2);
+ building(718,301,105,126,"#718baf","#465c86","#a6b6d3","#bad6ef",3,4);
+ tree(25,309,.8);tree(270,307,.85);tree(685,308,.9);tree(846,310,.8);
+ // Company site: the building actually grows as the player expands.
+ officeVisual+=((state.office)-officeVisual)*(reduced?1:Math.min(1,dt*4));
+ const mainW=166+officeVisual*39, mainH=102+officeVisual*43, bx=440-mainW/2;
+ rect(294,297,312,15,"#94b2a0");
+ building(bx,303,mainW,mainH,"#287f92","#165a71","#75bec7","#b6e9e9",Math.round(4+officeVisual),Math.round(3+officeVisual),true);
+ if(officeVisual>.45){const a=clamp((officeVisual-.45)*2,0,1);g.globalAlpha=a;building(bx+mainW+40,303,69,72+officeVisual*19,"#438b98","#245e72","#80bcc4","#b8e3df",2,2);g.globalAlpha=1;}
+ if(officeVisual>1.45){g.globalAlpha=clamp((officeVisual-1.45)*2,0,1);building(bx-93,303,65,97,"#438b98","#245e72","#80bcc4","#b8e3df",2,3);g.globalAlpha=1;}
+ const signW=Math.min(mainW-12,155);
+ round(440-signW/2,303-mainH-17,signW,22,4,"#10384d");g.fillStyle="#d7fff1";g.font="bold 12px Arial";g.textAlign="center";g.textBaseline="middle";
+ let sign=state.started?state.name.toUpperCase():"YOUR STARTUP";while(g.measureText(sign).width>signW-12&&sign.length>5)sign=sign.slice(0,-2)+"…";g.fillText(sign,440,303-mainH-6);
+ // Tiny delivery truck and pedestrians.
+ const carX=((clock*48+35)%(W+140))-95;round(carX,329,54,20,5,"#eab85b");round(carX+37,334,23,15,4,"#eab85b");rect(carX+40,336,10,6,"#99c7d1");ellipse(carX+12,350,6,6,"#253746");ellipse(carX+48,350,6,6,"#253746");
+ for(let i=0;i<state.team;i++){const lane=i%2;const x=340+(i*47)%215+Math.sin(clock*(.75+i*.04)+i*2)*23;person(x,312+lane*10,i,clock);}
+ for(let i=0;i<Math.min(7,Math.ceil(state.customers/30));i++){const x=70+(i*123+clock*(i%2?15:-13)+10000)%740;person(x,400+(i%2)*8,i+3,clock);}
+ // Floating cash tokens and visual feedback for the selected action.
+ if(!reduced){
+ particles=particles.filter(p=>p.age<p.life);
+ for(const p of particles){p.age+=dt;const alpha=Math.max(0,1-p.age/p.life);g.globalAlpha=alpha;const x=p.x+p.vx*p.age,y=p.y+(p.vy||-52)*p.age+30*p.age*p.age;if(p.label){if(p.label.length<=2){ellipse(x,y,10,10,p.color);g.fillStyle="#15443a";g.font="bold 13px Arial";}else{g.font="bold 13px Arial";const ww=g.measureText(p.label).width+18;round(x-ww/2,y-13,ww,26,8,"#0b1728");g.fillStyle=p.color;}g.textAlign="center";g.textBaseline="middle";g.fillText(p.label,x,y);}else ellipse(x,y,3.4,3.4,p.color);g.globalAlpha=1;}
+ }
+ requestAnimationFrame(animate);
+}
+updatePreview();requestAnimationFrame(animate);
+</script>
+</body>
+</html>
